@@ -1,12 +1,15 @@
-// "The World in One Day" — news-image-20261126 (PIL poster version).
+// "The World in One Day" — news-image-20261126 (hybrid poster version).
 //
 // The poster is finished before this program runs: entry.png, sitting next to
 // this file, is the 1024x1024 image that sums up Thursday 26 November 2026.
-// The grader judges the bytes this program writes to /output/entry.png, so
-// this program's whole job is to hand those bytes over intact. It reads the
-// poster, checks it is really a PNG of the size the bounty allows, writes it
-// out, and then reads the copy back and compares digests so a truncated or
-// corrupted write fails loudly here instead of silently at the gate.
+// Its artwork is AI-generated editorial illustration (one scene per story,
+// drawn with no text in them) with every label typeset programmatically, so
+// the words stay crisp at any size. The grader judges the bytes this program
+// writes to /output/entry.png, so this program's whole job is to hand those
+// bytes over intact. It reads the poster, checks it is really a PNG of the
+// size the bounty allows, writes it out, and then reads the copy back and
+// compares digests so a truncated or corrupted write fails loudly here
+// instead of silently at the gate.
 // Run it locally with MAKEFUN_OUTPUT_DIR set, e.g.:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 import { createHash } from "node:crypto";
